@@ -1,9 +1,8 @@
 {
   "name": "dsh-aux-failover",
   "version": "1.1.0",
-  "private": true,
   "type": "module",
-  "description": "Rotates purpose-tagged auxiliary model requests (session titles, translations, timeline reports, ...) to the next configured candidate when a call fails before producing content. Main conversation requests are never touched.",
+  "description": "A DeepSeek Harness (DSH) plugin that automatically tries the next model when an auxiliary model call (session titles, translations, timeline reports, ...) fails before producing output. Your main chat model is never switched.",
   "license": "MIT",
   "author": "lvr0",
   "repository": {

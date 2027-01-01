@@ -6,6 +6,12 @@
 
 > 这是一个社区插件，与 DeepSeek 官方无关。
 
+## 人话版（这个插件帮你做什么）
+
+DSH 会让一个「辅助模型」帮忙做小事：给会话起标题、翻译、写时间线报告…… 以前这个模型报错（模型没加载、额度用完、网络出错等），这些小事就失败了。装上这个插件以后，它会自动按你排好的顺序换下一个模型再试，直到成功；你不用自己去设置里换模型，也不用担心标题变回一句话。它**不会**换掉你正在聊天的主模型，也只在辅助任务还没开始输出内容时才会换。
+
+想调整顺序，去 **插件 → 辅助模型失败轮转**：用鼠标拖动模型排序；一次勾选多个模型加入或删除；点「测试」看某个模型能不能正常起标题。
+
 ## 功能
 
 - 只处理带 `purpose` 的辅助请求，无 `purpose` 的主会话请求完全不受影响。
@@ -89,6 +95,12 @@ npm test
 ## English
 
 `dsh-aux-failover` is a DeepSeek Harness (DSH) community plugin that rotates purpose-tagged auxiliary model requests (session titles, translation, timeline reports, auto review, …) to the next configured candidate when a call fails before producing real output. Main conversation requests are never touched.
+
+### What it does, in plain words
+
+DSH asks a separate "auxiliary" model to do small jobs such as naming a session, translating, or writing timeline reports. If that model fails (model not loaded, quota exhausted, network error, …), the job used to fail too. With this plugin, DSH automatically tries the next model in your list until one works — you don't have to change settings by hand. Your main chat model is never switched, and switching only happens when an auxiliary request fails before any real output has been produced.
+
+On the Plugins page card you can drag models to reorder them, tick several to add or remove at once, and press Test to check whether a model can produce a session title.
 
 - Only `usage` / `block-start` chunks may precede an error without blocking rotation; once real output chunks have been delivered, the plugin stops rotating.
 - Cancellation is respected; candidate order starts at the requested route, then continues through the configured list and wraps around.

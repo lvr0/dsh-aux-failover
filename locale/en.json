@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Auxiliary model failover",
-    "description": "When a purpose-tagged auxiliary model call (session title, translation, timeline report, auto review) fails before producing content, retries the next configured candidate route in order. Main conversation requests are never redirected. Manage candidates on the plugin's detail page in Plugins: drag to reorder, multi-select to remove, multi-select across providers to add from the live model catalog, and test title generation per route with the official title prompt."
+    "description": "When DSH's auxiliary model (used for session titles, translations and other small jobs) fails, automatically retry the next model in your list; your main chat model is never switched. Reorder by dragging, add or remove several at once, and test each model on the Plugins page."
   }
 }
