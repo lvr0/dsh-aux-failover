@@ -1,7 +1,6 @@
 {
   "name": "dsh-aux-failover",
   "version": "1.1.0",
-  "private": true,
   "type": "module",
   "description": "A DeepSeek Harness (DSH) plugin that automatically tries the next model when an auxiliary model call (session titles, translations, timeline reports, ...) fails before producing output. Your main chat model is never switched.",
   "license": "MIT",
